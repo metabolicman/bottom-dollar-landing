@@ -12,12 +12,12 @@ Make the weekly text feel real on the first screen, and give the page a sense of
 |---|---|---|
 | `motion.js` | 0.7 KB | Adds `.play` to any `[data-play]` element once it is 35% on screen. Runs once per element. |
 | `assets/receipt-thumb.svg` | 0.7 KB | Receipt drawing used inside the outgoing text bubble. Shown at 48 x 66 px. |
-| `assets/img/dash-receipts-640.webp` | 42 KB | Truck dashboard with receipts and a phone. 640 x 480. |
-| `assets/img/dash-receipts-1200.webp` | 105 KB | Same, 1200 x 900, for large or 2x screens. |
-| `assets/img/shoebox-320.webp` | 16 KB | Shoebox of receipts. 320 x 320. |
-| `assets/img/shoebox-640.webp` | 52 KB | Same, 640 x 640, for 2x screens. |
-| `assets/img/van-jobsite-640.webp` | 27 KB | Work van at a job site. 640 x 360. |
-| `assets/img/van-jobsite-1200.webp` | 72 KB | Same, 1200 x 675. |
+| `assets/img/photo-dash-receipts-640.webp` | 34 KB | Truck dashboard with receipts, tape, pen, phone. Phone-style photo. 640 x 480. |
+| `assets/img/photo-dash-receipts-1200.webp` | 82 KB | Same, 1200 x 900, for large or 2x screens. |
+| `assets/img/photo-shoebox-320.webp` | 16 KB | Shoebox of receipts on a workbench. Phone-style photo. 320 x 320. |
+| `assets/img/photo-shoebox-640.webp` | 54 KB | Same, 640 x 640, for 2x screens. |
+| `assets/img/photo-van-jobsite-640.webp` | 34 KB | Plain white work van at a house job site. Phone-style photo. 640 x 360. |
+| `assets/img/photo-van-jobsite-1200.webp` | 96 KB | Same, 1200 x 675. |
 
 All images are two colors only: navy `#1E2A4A` on carbon yellow `#F6E7A1`. They show no people, no words, and no logos.
 
@@ -65,3 +65,16 @@ All images are two colors only: navy `#1E2A4A` on carbon yellow `#F6E7A1`. They 
 - The receipt reply in the hero says "Got it. $84.12 for Smith. Reply FIX if wrong." Keep it under about 48 characters so it stays one line on desktop.
 - Nov 11 update: the desktop phone is a fixed height (31rem at 1160px and up, 34rem at 1024 to 1159px, 37rem at 900 to 1023px). Any new line of sample text must be checked at 900px, 1024px, and 1160px so the Thursday label is not clipped.
 - Growth layout limit: the outgoing bubble fits one short job name (up to about 10 characters) next to the receipt thumbnail.
+
+
+## Update, December 7, 2026: phone-style photos
+
+The two-color prints are replaced by realistic phone-style photos in the same slots, sizes, and markup. Rules: no people or faces, no logos or van lettering, no readable receipt text. The footer line "The photos on this page are made-up scenes created for this site. They are not photos of our customers." must stay as long as these photos are used. Swap in real customer photos only with written permission.
+
+## Update, December 7, 2026: iPhone Messages hero
+
+- Frame: 10px #1C1C1E bezel, 46px radius, 2px navy ring plus the 8px navy offset shadow. Status bar (9:41, island, signal, wifi, battery) and input bar are `aria-hidden`.
+- Bubbles: incoming #E9E9EB with black text (17:1). Outgoing SMS green #17692C with white text (6.8:1). Apple's own green is 2.2:1, so it is not used. Loss text inside the phone is #9B1C12.
+- Thread: `.thread` (scroll box, `tabindex="0"`, `role="region"`) holds `.thread-in`. On desktop it uses `flex-direction: column-reverse` so it opens at the newest message. Do not switch to `justify-content: flex-end`; that makes older messages unreachable.
+- Photo: `.msg-photo` 200x150 on phones, 168x126 on desktop, 18px radius, not lazy (it is in the first screen, 11 KB).
+- Steps: 0.2s photo and "Smith", 1.1s reply, 2.6s Monday report. Total under 5s.

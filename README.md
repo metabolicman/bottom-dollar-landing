@@ -22,7 +22,7 @@ To preview locally, open `index.html` in a browser, or run `python3 -m http.serv
 | `motion.js` | Plays each animation once when it scrolls into view. Page works fully without it. |
 | `styles.css` | All styles, mobile first. |
 | `assets/` | Logo, icon, stamp, and receipt thumbnail SVGs. |
-| `assets/img/` | Two-color WebP illustrations, two sizes each. |
+| `assets/img/` | Phone-style WebP photos (made-up scenes, no people), two sizes each. |
 | `assets/fonts/` | TeX Gyre Schola Bold (a free Century Schoolbook-style font) and its license. |
 | `docs/screenshots/` | QA screenshots at 375px and 1440px. |
 | `CHANGELOG.md` | What changed and when. |
@@ -62,7 +62,7 @@ Features on the page describe the v1 plan in Build Spec v1. They are not live ye
 - Hard offset shadow on the phone only, to lift the one object that matters on the first screen.
 - Sample table turns into one block per job on phones, so the Profit column is never cut off.
 - Motion: one play-through in the hero phone and one stamp landing. Each plays once and ends still, so nobody has to wait or reread. Reduced motion and no-JS show the final state.
-- Illustrations: two-color prints (navy on carbon yellow) of the trade world, no people. They set the scene and never stand in for proof.
+- Photos: everyday phone-style shots of the trade world (truck dash, shoebox of receipts, work van), no people, no logos, no readable receipts. A footer line says they are made-up scenes, so they never stand in for proof.
 - FAQ uses native details and summary tags, so it works with a keyboard and needs no JavaScript.
 - No light or dark toggle. The page is light only, on purpose, because older readers on job sites need strong contrast in daylight.
 

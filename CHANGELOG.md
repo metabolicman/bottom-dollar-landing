@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0, December 7, 2026 (branch design/phone-photos)
+
+- Swapped the three two-color illustrations for realistic phone-style photos in the same spots and sizes: receipts on a truck dashboard, a shoebox of receipts on a workbench, and a work van at a job site.
+- No people, no logos, no readable receipt text. Footer now says the photos are made-up scenes, not customer photos.
+- Hero phone now looks like iPhone Messages: status bar, contact header, gray incoming bubbles with tails, SMS green outgoing bubbles (darkened to #17692C for 6.8:1 with white text), and a "Text Message" bar.
+- The Thursday message is now a real-looking photo of a receipt on a truck seat with outlets and wire (`assets/img/text-receipt-320/640.webp`, 11 and 40 KB), followed by "Smith".
+- Desktop phone grows with screen height (496px at 1280x720, 676px at 1440x900). The thread scrolls like a real chat and starts at the newest message, with or without JS. The Monday report now lands at 2.6s so the photo stays in view first.
+
 ## 0.2.1, November 11, 2026 (branch design/hero-phone-fit)
 
 - Desktop hero now fits one screen at 1280x720 and 1440x900. The phone is a fixed 496px tall (31rem) at full width, taller only on narrow desktops (900 to 1159px) so the finished text never clips.
