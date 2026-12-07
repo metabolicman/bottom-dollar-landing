@@ -6,11 +6,11 @@
   clearTimeout(window.__bdFailsafe);
   if (!root.classList.contains('motion')) return;
 
-  /* Hero thread: step 1 at 0.2s, step 2 at 1.1s, step 3 at 2.0s */
+  /* Hero thread: step 1 at 0.2s, step 2 at 1.1s, step 3 at 2.6s, so the photo stays in view a moment */
   function playThread(phone) {
     phone.querySelectorAll('[data-step]').forEach(function (el) {
       var step = parseInt(el.getAttribute('data-step'), 10) || 1;
-      setTimeout(function () { el.classList.add('shown'); }, 200 + (step - 1) * 900);
+      setTimeout(function () { el.classList.add('shown'); }, [200, 1100, 2600][step - 1] || 200);
     });
   }
 

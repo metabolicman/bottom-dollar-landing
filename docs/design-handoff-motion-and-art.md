@@ -70,3 +70,11 @@ All images are two colors only: navy `#1E2A4A` on carbon yellow `#F6E7A1`. They 
 ## Update, December 7, 2026: phone-style photos
 
 The two-color prints are replaced by realistic phone-style photos in the same slots, sizes, and markup. Rules: no people or faces, no logos or van lettering, no readable receipt text. The footer line "The photos on this page are made-up scenes created for this site. They are not photos of our customers." must stay as long as these photos are used. Swap in real customer photos only with written permission.
+
+## Update, December 7, 2026: iPhone Messages hero
+
+- Frame: 10px #1C1C1E bezel, 46px radius, 2px navy ring plus the 8px navy offset shadow. Status bar (9:41, island, signal, wifi, battery) and input bar are `aria-hidden`.
+- Bubbles: incoming #E9E9EB with black text (17:1). Outgoing SMS green #17692C with white text (6.8:1). Apple's own green is 2.2:1, so it is not used. Loss text inside the phone is #9B1C12.
+- Thread: `.thread` (scroll box, `tabindex="0"`, `role="region"`) holds `.thread-in`. On desktop it uses `flex-direction: column-reverse` so it opens at the newest message. Do not switch to `justify-content: flex-end`; that makes older messages unreachable.
+- Photo: `.msg-photo` 200x150 on phones, 168x126 on desktop, 18px radius, not lazy (it is in the first screen, 11 KB).
+- Steps: 0.2s photo and "Smith", 1.1s reply, 2.6s Monday report. Total under 5s.
