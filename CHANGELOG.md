@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0, December 7, 2026 (branch design/phone-photos)
+
+- Swapped the three two-color illustrations for realistic phone-style photos in the same spots and sizes: receipts on a truck dashboard, a shoebox of receipts on a workbench, and a work van at a job site.
+- No people, no logos, no readable receipt text. Footer now says the photos are made-up scenes, not customer photos.
+
 ## 0.2.1, November 11, 2026 (branch design/hero-phone-fit)
 
 - Desktop hero now fits one screen at 1280x720 and 1440x900. The phone is a fixed 496px tall (31rem) at full width, taller only on narrow desktops (900 to 1159px) so the finished text never clips.
